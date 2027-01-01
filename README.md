@@ -51,4 +51,4 @@ I design, build, and validate embedded hardware—from schematic capture and mul
 
 - **Email:** Bandi.chinanarasimharao@gmail.com
 - **Open to:** PCB Design Engineer, Hardware Validation, and Embedded Systems roles
-- 
+  
